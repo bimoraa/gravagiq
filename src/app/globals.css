@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-display: var(--font-sf-pro-display);
+  --font-rounded: var(--font-sf-pro-rounded);
+  --font-text: var(--font-sf-pro-text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #07110f;
+  color: #f2f3ec;
+  font-family: var(--font-sf-pro-text), sans-serif;
+}
+
+::selection {
+  background: #f0b35b;
+  color: #07110f;
+}
+
+.gravagiq_grid {
+  background-image: linear-gradient(rgba(242, 243, 236, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242, 243, 236, 0.055) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.gravagiq_glow {
+  background: radial-gradient(circle, rgba(240, 179, 91, 0.22), transparent 66%);
+  filter: blur(8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+}
